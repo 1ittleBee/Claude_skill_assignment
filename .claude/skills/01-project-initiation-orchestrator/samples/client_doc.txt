@@ -1,0 +1,112 @@
+================================================================================
+CLIENT REQUIREMENTS DOCUMENT - HEALTHWELL PATIENT PORTAL
+================================================================================
+Document Version:  2.1
+Date:              June 28, 2026
+Submitted By:      Dr. Anil Mehta, Chief Medical Officer, HealthWell Hospital
+Project:           Patient Self-Service Portal
+Priority:          CRITICAL
+
+================================================================================
+1. PROJECT OVERVIEW
+================================================================================
+
+HealthWell Hospital is a multi-specialty hospital with 50+ doctors serving
+approximately 2,000 patients per month. We require a digital patient portal
+to reduce front-desk workload, minimize patient wait times, and improve
+overall patient experience.
+
+The portal will be accessed via web browser and mobile app (Android + iOS).
+The MVP must be ready within 4 months.
+
+================================================================================
+2. STAKEHOLDERS
+================================================================================
+  - Patients (primary users)
+  - Hospital Front Desk Staff
+  - Doctors
+  - Billing Department
+  - IT Department
+  - Insurance Providers (third-party integration)
+
+================================================================================
+3. FUNCTIONAL REQUIREMENTS
+================================================================================
+
+3.1 PATIENT REGISTRATION & PROFILE
+    - Self-registration with email/phone verification
+    - Login via email/password OR OTP
+    - Profile management (personal info, medical history, allergies)
+    - Upload medical documents (PDF, JPG)
+    - Insurance card upload and verification
+
+3.2 APPOINTMENT BOOKING
+    - Search doctors by specialty, name, availability
+    - View doctor's profile (qualifications, experience, ratings)
+    - Book / reschedule / cancel appointments
+    - Choose between in-person or video consultation
+    - Calendar view of upcoming appointments
+    - Automated SMS/email reminders (24 hours before)
+
+3.3 TELEMEDICINE (VIDEO CONSULTATION)
+    - HD video calling within the portal
+    - In-call chat
+    - Screen sharing (for showing test reports)
+    - Recording capability (with patient consent)
+    - Prescription generation post-consultation
+
+3.4 PRESCRIPTION & MEDICAL RECORDS
+    - View all past prescriptions
+    - Download as PDF
+    - View test reports (lab, radiology)
+    - Share reports with other doctors
+    - Medicine reminders
+
+3.5 BILLING & PAYMENTS
+    - View outstanding bills
+    - Online payment (credit card, debit card, net banking, UPI)
+    - Insurance claim integration
+    - Payment receipts
+    - Refund requests for cancellations
+
+3.6 DOCTOR DASHBOARD
+    - View daily/weekly schedule
+    - Patient list for the day
+    - Quick access to patient history
+    - Write e-prescriptions
+    - Lab order requests
+    - Telemedicine session controls
+
+================================================================================
+4. NON-FUNCTIONAL REQUIREMENTS
+================================================================================
+  - Compliance: HIPAA, DISHA (India), GDPR
+  - Performance: Support 500 concurrent users, page load < 2 seconds
+  - Availability: 99.95% uptime (24/7)
+  - Security: End-to-end encryption, multi-factor authentication
+  - Languages: English, Hindi
+
+================================================================================
+5. CONSTRAINTS
+================================================================================
+  - Budget:        $120,000 USD
+  - Timeline:      4 months (hard deadline Oct 31, 2026)
+  - Hosting:       On-premise preferred with AWS backup
+  - Integration:   Must integrate with existing HIS using HL7 FHIR standard
+
+================================================================================
+6. SUCCESS METRICS
+================================================================================
+  - 60% reduction in front-desk inquiries within 3 months
+  - 80% of appointments booked online within 3 months
+  - Patient satisfaction score > 4.5/5
+
+================================================================================
+APPROVALS
+================================================================================
+  Prepared By:    HealthWell IT Team
+  Reviewed By:    Dr. Anil Mehta (CMO)
+  Final Approval: Pending (target: July 7, 2026)
+================================================================================
+END OF DOCUMENT
+================================================================================

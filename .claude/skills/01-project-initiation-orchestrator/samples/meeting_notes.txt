@@ -1,0 +1,108 @@
+================================================================================
+DISCOVERY MEETING NOTES - FASHIONHUB ONLINE PORTAL
+================================================================================
+Date:        July 5, 2026
+Duration:    60 minutes
+Location:    Microsoft Teams
+Project ID:  PRJ-2026-007
+
+ATTENDEES:
+  - John Patel     (CEO, FashionHub Inc.) - Client
+  - Sarah Chen     (CTO, FashionHub Inc.) - Client
+  - Mike Roberts   (Project Manager, Tech Solutions) - Our side
+  - Priya Sharma   (Business Analyst, Tech Solutions) - Our side
+  - David Kim      (Lead Developer, Tech Solutions) - Our side
+
+================================================================================
+DISCUSSION SUMMARY
+================================================================================
+
+John opened the meeting: "We need a modern online portal for our fashion
+business. Right now we're selling only through Instagram and physical stores.
+We're losing customers who prefer shopping online with proper catalogs."
+
+-------------------------------------------------------------------------------
+KEY REQUIREMENTS DISCUSSED:
+-------------------------------------------------------------------------------
+
+1. USER MANAGEMENT
+   - Customers should be able to register with email
+   - Login with email + password (Google login would be nice)
+   - User profile page (name, address, order history)
+   - Password reset functionality
+   - Wishlist feature for saving favorite items
+
+2. PRODUCT CATALOG
+   - Browse all products with images
+   - Search by product name
+   - Filter by: category, price range, brand, size, color, rating
+   - Sort by: price (low to high), popularity, newest
+   - Product detail page with multiple images, description, reviews
+   - Related products section
+   - Stock availability indicator (in stock / out of stock)
+
+3. SHOPPING CART & CHECKOUT
+   - Add to cart from product page
+   - View cart, modify quantities, remove items
+   - Apply discount coupons at checkout
+   - Checkout: address, shipping method, payment
+   - Guest checkout option (without registration)
+   - Order confirmation email with PDF invoice
+
+4. PAYMENT INTEGRATION
+   - Must support: Credit/Debit cards, PayPal, Stripe
+   - Cash on Delivery (COD) option
+   - Secure payment gateway (PCI-DSS compliant)
+   - Refund processing for returns
+   - Multi-currency support (USD, EUR, GBP at minimum)
+
+5. ORDER MANAGEMENT
+   - Customer order history
+   - Real-time order tracking (Processing -> Shipped -> Delivered)
+   - Email notifications at each status change
+   - Order cancellation (only if not yet shipped)
+   - Reorder functionality
+
+6. ADMIN DASHBOARD
+   - Manage products (add/edit/delete, bulk upload via CSV)
+   - Manage orders (view, update status, process refunds)
+   - Manage users (view, deactivate)
+   - Inventory management
+   - Sales reports (daily/weekly/monthly)
+   - Best-selling products
+   - Customer analytics
+   - Coupon/promotion management
+
+7. NON-FUNCTIONAL REQUIREMENTS
+   - Mobile responsive (works on phones, tablets, desktops)
+   - Fast loading (under 3 seconds)
+   - SEO-friendly URLs and structure
+   - Support at least 1000 concurrent users
+   - 99.9% uptime
+   - Secure (HTTPS, encrypted passwords, GDPR-compliant)
+
+--------------------------------------------------------------------------------
+CONSTRAINTS & DEADLINES:
+--------------------------------------------------------------------------------
+  - Budget:        $50,000 USD
+  - Timeline:      3 months (must launch before Q4 holiday season 2026)
+  - Tech Stack:    Open to suggestions, but must integrate with their SAP ERP
+  - Hosting:       AWS preferred (client already uses AWS)
+
+--------------------------------------------------------------------------------
+ASSUMPTIONS:
+--------------------------------------------------------------------------------
+  - Client will provide product images and descriptions
+  - Client has product inventory data ready for upload
+  - SAP ERP API documentation will be shared
+
+--------------------------------------------------------------------------------
+RISKS IDENTIFIED:
+--------------------------------------------------------------------------------
+  - SAP ERP integration complexity
+  - Payment gateway delays (if Stripe/PayPal setup is delayed)
+  - Scope creep (potential for many "small" additions)
+  - Holiday season deadline is fixed (cannot slip)
+
+Next Meeting: July 12, 2026 (Proposal Review)
+================================================================================

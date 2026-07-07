@@ -1,0 +1,203 @@
+================================================================================
+VOICE TRANSCRIPT - DISCOVERY CALL
+================================================================================
+Source:        Recorded Discovery Call (Zoom)
+Duration:       45 minutes
+Date:           July 4, 2026
+Speakers:       [00:00:00] - Lisa (Client, Owner of EduLearn Academy)
+                [00:00:00] - Tom (Client, Head of Operations)
+                [00:00:00] - Raj (Sales, Tech Solutions)
+                [00:00:00] - Maya (BA, Tech Solutions)
+
+================================================================================
+TRANSCRIPT (Cleaned and punctuated for clarity)
+================================================================================
+
+[00:00:15] Raj:
+Thanks for joining today Lisa and Tom. So I understand you're looking to
+digitize your academy operations. Can you give us an overview of what
+you're trying to achieve?
+
+[00:00:32] Lisa:
+Yes, so EduLearn Academy has been running for about eight years now. We
+offer online courses for school students, grades six to twelve. Right now
+everything is very manual. We have teachers uploading recorded videos on
+YouTube unlisted links, students paying through bank transfer, and we
+track attendance and assignments in Excel sheets. It's becoming impossible
+to manage because we now have over three thousand active students.
+
+[00:01:08] Tom:
+Yeah, exactly. We're seeing a lot of drop-offs because the experience is
+so fragmented. Students have to go to different places for different
+things. We want one unified platform.
+
+[00:01:25] Maya:
+Got it. So you're looking for a learning management system essentially. Can
+you walk me through what features are most important?
+
+[00:01:40] Lisa:
+Absolutely. First thing is course browsing and enrollment. Students
+should be able to see all available courses, read descriptions, watch
+preview videos, and enroll online with payment. We need to support credit
+cards, debit cards, UPI, and net banking for the Indian market.
+
+[00:02:18] Tom:
+And we need a robust video player. Teachers will record lectures and
+upload them. They should support multiple formats, mp4 mainly. We don't
+want students downloading the videos, so DRM or some kind of protection.
+
+[00:02:55] Lisa:
+Right. After lectures, students need to take quizzes and assignments. So
+we need an assessment module. Multiple choice questions, short answers,
+file upload for assignments. Auto-grading for MCQs, manual grading for
+others. Teachers should have a dashboard to view submissions and grade
+them.
+
+[00:03:30] Tom:
+Progress tracking is huge. Students should see their progress through
+the course. Parents especially want to see how their kids are doing.
+Maybe a parent dashboard too.
+
+[00:03:55] Maya:
+Any social or community features?
+
+[00:04:02] Lisa:
+Yes, a discussion forum would be great. Students can ask questions and
+other students or teachers can answer. We need moderation tools because
+we've seen inappropriate content before.
+
+[00:04:25] Tom:
+For live classes, we want to schedule and conduct them through the
+platform itself. Integration with something like Zoom or using our own
+WebRTC, we're open to suggestions. Teachers should be able to schedule
+recurring classes, share screen, record the session, and upload the
+recording automatically.
+
+[00:05:10] Maya:
+What about certificates? Do students get certificates on completion?
+
+[00:05:18] Lisa:
+Yes, definitely. Auto-generated PDF certificates with the student's name,
+course name, completion date, and a unique verification code. Anyone
+should be able to enter the code on our website to verify if a
+certificate is real.
+
+[00:05:45] Tom:
+One more important thing - we need a mobile app, both Android and iOS.
+Many of our students access content on phones. But also a web version
+for parents and on desktop.
+
+[00:06:10] Maya:
+Understood. What about teacher and admin roles?
+
+[00:06:15] Tom:
+Teachers need a dashboard to manage their courses, upload content, view
+student progress, grade assignments, schedule live classes, communicate
+with students. Admins need to manage users, courses, payments, view
+analytics, manage coupons and discounts. Super admin for us to manage
+everything.
+
+[00:07:00] Lisa:
+Reporting is important. We want to see enrollment numbers, revenue,
+popular courses, student engagement, completion rates. Weekly and
+monthly reports emailed automatically.
+
+[00:07:25] Maya:
+Got it. Let me ask about integration. Any existing systems?
+
+[00:07:35] Lisa:
+We currently use Tally for accounting. We need the new system to
+integrate with it for invoice sync. Also email - students will get a lot
+of emails through this system, so it has to be reliable.
+
+[00:08:00] Tom:
+Oh, and push notifications. Both email and in-app for important events
+like assignment due dates, live class starting soon, grade posted.
+
+[00:08:30] Maya:
+Good. Let me ask about non-functional stuff. How many concurrent users
+do you expect?
+
+[00:08:42] Lisa:
+Peak time is evenings, six to nine PM. We might have up to two thousand
+concurrent users during live classes. Regular usage probably around
+five hundred concurrent.
+
+[00:09:15] Maya:
+And budget? Timeline?
+
+[00:09:22] Tom:
+We have budget of around eighty thousand dollars. And we want this
+launched by September, before the new academic year starts in October.
+
+[00:09:48] Maya:
+That's quite tight. Three months for an LMS of this size is aggressive
+but doable if we scope the MVP carefully. We'll need to discuss what
+goes into MVP versus later phases.
+
+[00:10:10] Lisa:
+That's fine, we understand. Let's prioritize the must-haves first.
+
+[00:10:25] Tom:
+The absolute must-haves are: user enrollment with payment, video
+player, assessments, basic progress tracking, certificates, and mobile
+access. Live classes and discussion forum can come in phase two if
+needed, but ideally included.
+
+[00:11:15] Maya:
+Got it. We'll prepare a detailed proposal with phased delivery. Any
+tech preferences?
+
+[00:11:30] Lisa:
+We're open. Whatever works. Our team can review.
+
+[00:11:40] Tom:
+Just make sure it's secure. We have student data, and we're in India so
+we need to follow the DPDP Act and also be COPPA-compliant since we have
+minors.
+
+[00:12:10] Raj:
+Great, we have a clear picture. We'll get back to you by next week with
+a formal proposal.
+
+[00:12:25] Lisa:
+Perfect, looking forward to it.
+
+[00:12:30] Tom:
+Thanks everyone.
+
+[00:12:35] [End of Recording]
+
+================================================================================
+KEY POINTS EXTRACTED
+================================================================================
+
+PROJECT:        EduLearn Academy - Online Learning Platform
+CLIENT:         EduLearn Academy (Lisa, Owner; Tom, Head of Operations)
+USERS:          3,000+ active students (grades 6-12)
+DEADLINE:       September 2026 (before academic year starts)
+BUDGET:         $80,000 USD
+
+MUST-HAVE FEATURES:
+  - Course browsing and enrollment
+  - Online payment (cards, UPI, net banking)
+  - Video player with DRM protection
+  - Assessments (MCQ, short answer, file upload)
+  - Progress tracking (student + parent dashboard)
+  - Auto-generated PDF certificates
+  - Mobile app (Android + iOS) + web
+
+SHOULD-HAVE FEATURES:
+  - Live classes (integrated)
+  - Discussion forum
+  - Teacher dashboard
+  - Push notifications & emails
+  - Reports and analytics
+
+CONSTRAINTS:
+  - 3-month timeline
+  - Peak load: 2000 concurrent users
+  - Must be DPDP Act + COPPA compliant
+================================================================================
+END OF TRANSCRIPT
+================================================================================
